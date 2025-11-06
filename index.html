@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <title>Clique sur Nami !</title>
+</head>
+
+<body>
+    <header>
+        <div class="logoContainer">
+            <img src="./assets/images/logo.png" alt="logo">
+        </div>
+        <h1>Clique sur Nami !</h1>
+        <div id="timerContainer">00:00</div>
+        <div id="scoreContainer">0000</div>
+        <section id="bestScoresContainer">
+            <h3>Meilleurs scores</h3>
+            <p>1 : <span id="bestScoreOne"></span></p>
+            <p>2 : <span id="bestScoreTwo"></span></p>
+            <p>3 : <span id="bestScoreThree"></span></p>
+        </section>
+
+    </header>
+    <main>
+        <div id="homeDisplay">
+            <section id="rules">
+                <h2>Comment jouer ?</h2>
+                <p>Dans ce jeu, vous devrez cliquer le plus possible sur la tête de Nami qui va se déplacer sur
+                    l'écran.
+                </p>
+                <p>Chaque clic réussi vous rapporte des points. Marquez-en le plus possible dans le temps imparti.</p>
+                <p>Plus le niveau de difficulté augmente, plus le clown va se déplacer vite.</p>
+            </section>
+            <div>
+                <p>Choisissez le niveau de difficulté : </p>
+                <div class="range">
+                    <label for="level">Facile</label>
+                    <input type="range" id="level" name="level">
+                    <label for="level">Difficile</label>
+                </div>
+                <button type="button" id="start">GO !</button>
+            </div>
+        </div>
+        <div id="gameDisplay">
+            <audio src="./assets/images/audioGame.mp3" id="audioGame"></audio>
+            <div id="imageDisplay">
+                <img src="./assets/images/faceNami.png" alt="nami">
+            </div>
+            <div id="imageTwoDisplay">
+                <img src="./assets/images/faceRobin.png" alt="robin">
+            </div>
+            <audio src="./assets/images/audioScore.mp3" id="audioScore"></audio>
+        </div>
+        <div id="endGameDisplay">
+            <h2>Fin de la partie</h2>
+            <p id="scoreDisplay"></p>
+            <div class="buttonContainer">
+                <button type="button" id="restart">Recommencer</button>
+                <button type="button" id="quit">Quitter</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="./assets/scripts/script.js"></script>
+</body>
+
+</html>
